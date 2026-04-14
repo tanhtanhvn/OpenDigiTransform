@@ -65,6 +65,7 @@
 ## CHUYÊN ĐỀ ĐÀO TẠO
 
 * [Chiến lược, Kiến trúc, Quản trị Dữ liệu công](https://fdsvn.gitbook.io/govdata)
+* [Quản trị Dữ liệu Web ](https://opendigitransform.gitbook.io/webdata)
 
 ## Hoạt động cộng đồng
 
