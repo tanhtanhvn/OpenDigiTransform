@@ -23,12 +23,12 @@
   * [Mô hình và giải pháp phát triển CSHT dữ liệu cho CPS và TPTM dựa trên các nền tảng số công nghệ mở](bai-viet-thao-luan/ha-tang-and-cong-nghe-mo/mo-hinh-va-giai-phap-phat-trien-csht-du-lieu-cho-cps-va-tptm-dua-tren-cac-nen-tang-so-cong-nghe-mo.md)
   * [Xây dựng từ điển dữ liệu liên kết mở dùng làm nền tảng cho chuyển đổi số chính phủ điện tử ở VN](bai-viet-thao-luan/ha-tang-and-cong-nghe-mo/xay-dung-tu-dien-du-lieu-lien-ket-mo-dung-lam-nen-tang-cho-chuyen-doi-so-chinh-phu-dien-tu-o-vn.md)
 * [Ứng dụng Chuyển đổi số](bai-viet-thao-luan/ung-dung-chuyen-doi-so/README.md)
+  * [Chuyển đổi số Doanh nghiệp SME: Giải pháp đột phá nhân lực từ mô hình liên kết đào tạo thực hành](bai-viet-thao-luan/ung-dung-chuyen-doi-so/chuyen-doi-so-doanh-nghiep-sme-giai-phap-dot-pha-nhan-luc-tu-mo-hinh-lien-ket-dao-tao-thuc-hanh.md)
   * [Nâng tầm quản lý tri thức và hiệu suất công việc bằng chiến lược xây dựng “bộ não thứ hai”](bai-viet-thao-luan/ung-dung-chuyen-doi-so/nang-tam-quan-ly-tri-thuc-va-hieu-suat-cong-viec-bang-chien-luoc-xay-dung-bo-nao-thu-hai.md)
   * [Quản lý chiến lược CĐS ngành GTVT bằng công cụ kiến trúc tham chiếu](bai-viet-thao-luan/ung-dung-chuyen-doi-so/quan-ly-chien-luoc-cds-nganh-gtvt-bang-cong-cu-kien-truc-tham-chieu.md)
   * [CĐS để góp phần vào tăng trưởng xanh từ góc nhìn của Luật Bảo vệ môi trường năm 2020](bai-viet-thao-luan/ung-dung-chuyen-doi-so/cds-de-gop-phan-vao-tang-truong-xanh-tu-goc-nhin-cua-luat-bao-ve-moi-truong-nam-2020.md)
   * [Ứng dụng công nghệ phòng, chống dịch Covid-19](bai-viet-thao-luan/ung-dung-chuyen-doi-so/ung-dung-cong-nghe-phong-chong-dich-covid-19.md)
   * [Chuyển đổi số ngành thông tin khoa học và công nghệ để hội nhập quốc tế](bai-viet-thao-luan/ung-dung-chuyen-doi-so/chuyen-doi-so-nganh-thong-tin-khoa-hoc-va-cong-nghe-de-hoi-nhap-quoc-te.md)
-  * [Chuyển đổi số Doanh nghiệp SME: Giải pháp đột phá nhân lực từ mô hình liên kết đào tạo thực hành](bai-viet-thao-luan/ung-dung-chuyen-doi-so/chuyen-doi-so-doanh-nghiep-sme-giai-phap-dot-pha-nhan-luc-tu-mo-hinh-lien-ket-dao-tao-thuc-hanh.md)
 
 ## Trao đổi với AI về mở
 
