@@ -28,6 +28,7 @@
   * [CĐS để góp phần vào tăng trưởng xanh từ góc nhìn của Luật Bảo vệ môi trường năm 2020](bai-viet-thao-luan/ung-dung-chuyen-doi-so/cds-de-gop-phan-vao-tang-truong-xanh-tu-goc-nhin-cua-luat-bao-ve-moi-truong-nam-2020.md)
   * [Ứng dụng công nghệ phòng, chống dịch Covid-19](bai-viet-thao-luan/ung-dung-chuyen-doi-so/ung-dung-cong-nghe-phong-chong-dich-covid-19.md)
   * [Chuyển đổi số ngành thông tin khoa học và công nghệ để hội nhập quốc tế](bai-viet-thao-luan/ung-dung-chuyen-doi-so/chuyen-doi-so-nganh-thong-tin-khoa-hoc-va-cong-nghe-de-hoi-nhap-quoc-te.md)
+  * [Chuyển đổi số Doanh nghiệp SME: Giải pháp đột phá nhân lực từ mô hình liên kết đào tạo thực hành](bai-viet-thao-luan/ung-dung-chuyen-doi-so/chuyen-doi-so-doanh-nghiep-sme-giai-phap-dot-pha-nhan-luc-tu-mo-hinh-lien-ket-dao-tao-thuc-hanh.md)
 
 ## Trao đổi với AI về mở
 
