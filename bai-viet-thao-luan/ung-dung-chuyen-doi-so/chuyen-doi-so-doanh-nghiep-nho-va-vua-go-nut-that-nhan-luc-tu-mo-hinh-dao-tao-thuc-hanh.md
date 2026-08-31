@@ -1,4 +1,6 @@
-# Chuyển đổi số Doanh nghiệp SME: Giải pháp đột phá nhân lực từ mô hình liên kết đào tạo thực hành
+# Chuyển đổi số doanh nghiệp nhỏ và vừa: Gỡ nút thắt nhân lực từ mô hình đào tạo thực hành
+
+_(Bài đăng Tạp chí Khoa học & Công nghệ Việt Nam, số 8 năm 2026)_
 
 #### 1. Bối cảnh Chiến lược: Doanh nghiệp nhỏ và vừa trong "Kỷ nguyên vươn mình"
 
