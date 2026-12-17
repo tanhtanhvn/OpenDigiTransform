@@ -8,7 +8,7 @@ Mục tiêu của cuộc thi là động viên phong trào học tập, nghiên 
 
 #### Nội dung thi Phần mềm Nguồn mở
 
-Phần mềm Nguồn mở (PMNM) là một nội dung thi quan trọng của OLP Tin học. Câu lạc bộ Phần mềm Tự do Nguồn mở Việt Nam (VFOSSA) là đơn vị thường trực, phụ trách về chuyên môn cho nội dung thi PMNM. Hình thức thi là lập trình hackathon theo đội tuyển dựa trên đề thi do Ban Tổ chức (BTC) đưa ra,. Mỗi đội thi phải bao gồm không quá 3 thí sinh và được dẫn dắt bởi một giảng viên của trường tham dự.
+Phần mềm Nguồn mở (PMNM) là một nội dung thi quan trọng của OLP Tin học. Câu lạc bộ Phần mềm Tự do Nguồn mở Việt Nam (VFOSSA) là đơn vị thường trực, phụ trách về chuyên môn cho nội dung thi PMNM. Hình thức thi là lập trình hackathon theo đội tuyển dựa trên đề thi do Ban Tổ chức (BTC) đưa ra. Mỗi đội thi phải bao gồm không quá 3 thí sinh và được dẫn dắt bởi một giảng viên của trường tham dự.
 
 Đề thi lập trình được xây dựng bởi các chuyên gia của VFOSSA, dựa trên việc thu thập các bài toán yêu cầu cần giải quyết từ thực tế và tuân theo một chủ đề chung do BTC đưa ra. Điểm đặc biệt và bắt buộc là toàn bộ kết quả sản phẩm của các đội thi phải được công bố trên một kho mã nguồn mở. Việc chấm điểm và sắp xếp phân hạng được dựa trên sản phẩm đã công bố trên kho nguồn mở và kết quả trình diễn tại buổi thi chung kết. BTC cũng yêu cầu các dự án phải là phần mềm nguồn mở được phát hành theo giấy phép OSI-approved và có thể truy cập tự do mã nguồn trên Internet.
 
@@ -37,5 +37,13 @@ Phần mềm Nguồn mở (PMNM) là một nội dung thi quan trọng của OLP
 **Chủ đề**: [Ứng dụng dữ liệu mở liên kết phục vụ chuyển đổi số](https://vfossa.vn/tin-tuc/gioi-thieu-chu-de-cuoc-thi-phan-mem-nguon-mo-olp-2025-746.html)
 
 **Đề thi**: [Phát triển ứng dụng thành phố thông minh dựa trên nền tảng dữ liệu mở](https://vfossa.vn/thong-bao/de-thi-phan-mem-nguon-mo-olp-2025-749.html)
+{% endstep %}
+
+{% step %}
+#### Năm 2026
+
+**Chủ đề**: [Xây dựng hệ điều hành doanh nghiệp số (DX-OS)](https://vfossa.vn/tin-tuc/gioi-thieu-mo-hinh-dx-os-va-chu-de-cuoc-thi-phan-mem-nguon-mo-olp-2026-761.html)
+
+**Đề thi**:  [Phát triển Hệ điều hành Chuyển đổi số bằng Công nghệ Lõi nguồn mở (DX-OS Open-Core)](https://vfossa.vn/tin-tuc/de-thi-phan-mem-nguon-mo-olp-2026-798.html)
 {% endstep %}
 {% endstepper %}
