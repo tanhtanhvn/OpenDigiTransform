@@ -14,6 +14,7 @@
   * [Chiến lược dữ liệu mở trong chuyển đổi số của chính phủ](bai-viet-thao-luan/kien-truc-and-giai-phap-mo/chien-luoc-du-lieu-mo-trong-chuyen-doi-so-cua-chinh-phu.md)
   * [Xây dựng hệ sinh thái dữ liệu mở cùng CMCN 4.0](bai-viet-thao-luan/kien-truc-and-giai-phap-mo/xay-dung-he-sinh-thai-du-lieu-mo-cung-cmcn-4.0.md)
   * [Xây dựng Chính phủ như là một nền tảng trong kỷ nguyên số](bai-viet-thao-luan/kien-truc-and-giai-phap-mo/xay-dung-chinh-phu-nhu-la-mot-nen-tang-trong-ky-nguyen-so.md)
+  * [Đề xuất xây dựng Khung kiến trúc hệ điều hành chuyển đổi số](bai-viet-thao-luan/kien-truc-and-giai-phap-mo/de-xuat-xay-dung-khung-kien-truc-he-dieu-hanh-chuyen-doi-so.md)
 * [Hạ tầng & Công nghệ mở](bai-viet-thao-luan/ha-tang-and-cong-nghe-mo/README.md)
   * [Hạ tầng kết nối, chia sẻ dữ liệu số dùng để triển khai hệ thống mã định danh điện tử quốc gia](bai-viet-thao-luan/ha-tang-and-cong-nghe-mo/ha-tang-ket-noi-chia-se-du-lieu-so-dung-de-trien-khai-he-thong-ma-dinh-danh-dien-tu-quoc-gia.md)
   * [Xây dựng hệ thống mã định danh điện tử dùng làm QR Code phục vụ kết nối, chia sẻ dữ liệu trong CPS](bai-viet-thao-luan/ha-tang-and-cong-nghe-mo/xay-dung-he-thong-ma-dinh-danh-dien-tu-dung-lam-qr-code-phuc-vu-ket-noi-chia-se-du-lieu-trong-cps.md)
